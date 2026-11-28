@@ -13,20 +13,20 @@ export interface MessageResponse {
   id: string;
   chatId: string;
   senderId: string;
-  text: string;
   timestamp: string;
   readBy: string[];
-}
-
-export interface SendMessageBody {
-  senderId: string;
   text: string;
 }
+
 
 // export interface Userody {
 //   userId: string;
 // }
 
+export interface SendMessageBody {
+  senderId: string;
+  text: string;
+}
 
 export interface UserBody {
   userId: string;

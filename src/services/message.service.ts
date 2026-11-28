@@ -4,6 +4,7 @@ import { ChatService } from './chat.service.js';
 
 import type { MessageResponse } from '../types/index.js';
 
+
 import { HttpError, validateId, validateMessageId } from './errors.js';
 
 export class MessageService {
@@ -45,9 +46,9 @@ export class MessageService {
            senderId,
       text: textValue,
       readBy: []
-
-
     });
+
+    
     const saved = await messageRef.get();
     const data = saved.data();
     if (!saved.exists || !data || !(data.timestamp instanceof Timestamp)) {
